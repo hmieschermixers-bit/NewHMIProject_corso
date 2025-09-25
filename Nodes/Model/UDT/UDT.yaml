@@ -1,0 +1,89 @@
+Name: UDT
+Type: FolderType
+Children:
+- Name: UDT_DriveSts
+  Id: g=2dd8b74208584794cbcca5118feec81e
+  Supertype: BaseObjectType
+  Children:
+  - Name: bReady
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: bOnline
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: bEnabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: bRunning
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: bFrequencyReached
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: bFrequencyDetection
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: bFault
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: bTorqueLimitReached
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: iSpeedOutput
+    Type: BaseDataVariableType
+    DataType: Int16
+  - Name: rCurrentOutput
+    Type: BaseDataVariableType
+    DataType: Float
+  - Name: iTorqueOutput
+    Type: BaseDataVariableType
+    DataType: Int16
+  - Name: iVoltageOutput
+    Type: BaseDataVariableType
+    DataType: Int16
+  - Name: iAlarmCode
+    Type: BaseDataVariableType
+    DataType: Int16
+  - Name: iWarningCode
+    Type: BaseDataVariableType
+    DataType: Int16
+  - Name: rPowerOutput
+    Type: BaseDataVariableType
+    DataType: Float
+  - Name: iFrequencyOutput
+    Type: BaseDataVariableType
+    DataType: Int16
+  - Name: sMessage
+    Type: BaseDataVariableType
+    DataType: String
+- Name: UDT_DriveCmd
+  Id: g=de8012dd8dee4478c83ffd8f7e073af9
+  Supertype: BaseObjectType
+  Children:
+  - Name: bRunForward
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: bResetAlarm
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: bRunReverse
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: fFrequencySetPoint
+    Type: BaseDataVariableType
+    DataType: Float
+  - Name: fAuxRifSetPoint
+    Type: BaseDataVariableType
+    DataType: Float
+  - Name: iTorqueSetPoint
+    Type: BaseDataVariableType
+    DataType: Byte
+  - Name: iRPMSetPoint
+    Type: BaseDataVariableType
+    DataType: Int16
+  - Name: iAccSetPoint
+    Type: BaseDataVariableType
+    DataType: Int16
+  - Name: iDecSetPoint
+    Type: BaseDataVariableType
+    DataType: Int16

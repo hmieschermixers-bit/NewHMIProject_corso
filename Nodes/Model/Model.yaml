@@ -1,0 +1,75 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- Name: Variable1
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: rFloat
+  Type: BaseDataVariableType
+  DataType: Float
+- File: Variables/Variables.yaml
+- Name: Variable2
+  Type: BaseDataVariableType
+  DataType: Boolean
+  ValueRank: OneDimension
+  ArrayDimensions: [10]
+- File: UDT/UDT.yaml
+- Class: DataType
+  Name: MyEnum
+  Id: g=5c82f2a02a9a70787c0fbd22e7dd740d
+  Supertype: Enumeration
+  EnumDefinition: 
+   {
+    "Name": "MyEnum",
+    "DataType": {
+     "IdType": 2,
+     "Id": "5c82f2a02a9a70787c0fbd22e7dd740d",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Value0",
+      "Value": 0,
+      "DisplayName": {
+       "LocaleId": "it-IT",
+       "Text": "Emergenza"
+      },
+      "Description": {
+       "LocaleId": "it-IT",
+       "Text": "stato 0"
+      }
+     },{
+      "Name": "Value1",
+      "Value": 1,
+      "DisplayName": {
+       "LocaleId": "it-IT",
+       "Text": "Attesa comando"
+      }
+     },{
+      "Name": "Value2",
+      "Value": 2,
+      "DisplayName": {
+       "LocaleId": "it-IT",
+       "Text": ""
+      }
+     },{
+      "Name": "Value3",
+      "Value": 3
+     },{
+      "Name": "Value4",
+      "Value": 4
+     },{
+      "Name": "Value5",
+      "Value": 5
+     },{
+      "Name": "Value6",
+      "Value": 6
+     }]
+   }
+  Children:
+  - Name: ns=0;EnumValues
+    Type: BaseDataVariableType
+    DataType: EnumValueType
+    ModellingRule: None
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: [{"TypeId":{"Id":7594},"Body":{"Value":0,"DisplayName":{"LocaleId":"it-IT","Text":"Emergenza"},"Description":{"LocaleId":"it-IT","Text":"stato 0"}}},{"TypeId":{"Id":7594},"Body":{"Value":1,"DisplayName":{"LocaleId":"it-IT","Text":"Attesa comando"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":2,"DisplayName":{"LocaleId":"it-IT","Text":""},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":3,"DisplayName":{"NamespaceIndex":-1,"LocaleId":"","Text":""},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":4,"DisplayName":{"NamespaceIndex":-1,"LocaleId":"","Text":""},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":5,"DisplayName":{"NamespaceIndex":-1,"LocaleId":"","Text":""},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":6,"DisplayName":{"NamespaceIndex":-1,"LocaleId":"","Text":""},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
